@@ -1,12 +1,12 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "MCP server that reads browser tab content and controls the browser",
   "homepage": "https://github.com/mantou132/browser4agent",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mantou132/browser4agent/releases/download/v0.6.0/browser4agent-x86_64-pc-windows-msvc.zip",
-      "hash": "c936d00f2d86752776785cbb1185a0f30024947096b6bc8b1e789e6320f247d5"
+      "url": "https://github.com/mantou132/browser4agent/releases/download/v0.6.1/browser4agent-x86_64-pc-windows-msvc.zip",
+      "hash": "e2f268fed615a6ad65d5e52fbecd77f4b1580c129ee728c0ace3506025538afc"
     }
   },
   "bin": "browser4agent.exe",
