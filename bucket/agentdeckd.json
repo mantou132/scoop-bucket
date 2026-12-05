@@ -1,16 +1,16 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Local agent daemon and session manager for AgentDeck",
   "homepage": "https://github.com/mantou132/AgentDeck",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mantou132/AgentDeck/releases/download/v1.2.0/agentdeckd-x86_64-pc-windows-msvc.zip",
-      "hash": "26b7b00422d785d59aab9296cf2d195149b453c6eb084a8e9b3ff35b7c90eea2"
+      "url": "https://github.com/mantou132/AgentDeck/releases/download/v1.2.1/agentdeckd-x86_64-pc-windows-msvc.zip",
+      "hash": "643c95eb31a65e6c6b06a77fd8675b58b179f7d9390efa2200be2f2f2d472b2a"
     },
     "arm64": {
-      "url": "https://github.com/mantou132/AgentDeck/releases/download/v1.2.0/agentdeckd-aarch64-pc-windows-msvc.zip",
-      "hash": "1718d5bb70232137888c41ffa019960f1b09e8643cc1f3c9086d0e8f8bb1cf9a"
+      "url": "https://github.com/mantou132/AgentDeck/releases/download/v1.2.1/agentdeckd-aarch64-pc-windows-msvc.zip",
+      "hash": "b5482b6cb88fdeea6cd3a9d454a41e38c8a51dce0530e77d38f79d8123aaeeb8"
     }
   },
   "bin": "agentdeckd.exe",
